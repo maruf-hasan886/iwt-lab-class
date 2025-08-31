@@ -1,0 +1,33 @@
+.container {
+  position: relative;
+  display: inline-block;
+  width: 100%;
+}
+
+.container img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.overlay-text {
+  position: absolute;
+  top: 10%;
+  left: 10%;
+  color: white;
+  font-size: 18px;
+  max-width: 80%;
+  background: rgba(0, 0, 0, 0.5); /* semi-transparent background */
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.overlay-text a {
+  color: #ffeb3b; /* yellow links */
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.overlay-text a:hover {
+  text-decoration: underline;
+}
